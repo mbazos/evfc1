@@ -11,21 +11,21 @@
         "astro": "astro"
     },
     "dependencies": {
-        "@fontsource-variable/cabin": "^5.3.0",
-        "@fontsource-variable/noto-sans-kr": "^5.3.1",
-        "@fontsource/bruno-ace-sc": "^5.3.0",
-        "@fontsource/rye": "^5.3.0",
-        "@fontsource/staatliches": "^5.3.0",
+        "@fontsource-variable/cabin": "^5.3.1",
+        "@fontsource-variable/noto-sans-kr": "^5.3.2",
+        "@fontsource/bruno-ace-sc": "^5.3.1",
+        "@fontsource/rye": "^5.3.1",
+        "@fontsource/staatliches": "^5.3.1",
         "aos": "^2.3.4"
     },
     "devDependencies": {
         "@astrojs/check": "^0.9.12",
-        "@astrojs/sitemap": "^3.7.6",
+        "@astrojs/sitemap": "^3.7.7",
         "@tailwindcss/vite": "^4.3.5",
         "@types/aos": "^3.0.8",
-        "astro": "^7.4.13",
+        "astro": "^7.4.14",
         "lucide-astro": "^0.556.0",
-        "prettier": "^3.10.1",
+        "prettier": "^3.10.2",
         "prettier-plugin-astro": "^1.1.2"
     },
     "engines": {
